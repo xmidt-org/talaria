@@ -369,8 +369,8 @@ github.com/xmidt-org/chronon v0.1.15 h1:S+NbNO1WeFy+39T8bTrrX+7p9fKwzenejAvJaqbk
 github.com/xmidt-org/chronon v0.1.15/go.mod h1:EvhpdKGQtWk1Q4lKy8ymDa0oVoqa931Be7sc7Uf0Jek=
 github.com/xmidt-org/clortho v0.1.18 h1:lgRS1vb+zOyN8i+bfZLeIe1AcOM3+JzBXSIgiAWdNDc=
 github.com/xmidt-org/clortho v0.1.18/go.mod h1:O92ScNczuCF4mK5697GPJn0nTFJR1VWADTTQgIq6+jQ=
-github.com/xmidt-org/eventor v1.0.51 h1:9hIbcsQ/dk/z2+ISOUsA7CcTWeYUoS9DAz0Sk/Ft1hw=
-github.com/xmidt-org/eventor v1.0.51/go.mod h1:7h3vQdzWfSxq1Icdg5oGAzuYL+efm20UnZIRLyimL+g=
+github.com/xmidt-org/eventor v1.0.52 h1:vSYgCfIxFwpGxsAkzbEP8kc3QaPA3ERrgwb9FvH0Z7k=
+github.com/xmidt-org/eventor v1.0.52/go.mod h1:7h3vQdzWfSxq1Icdg5oGAzuYL+efm20UnZIRLyimL+g=
 github.com/xmidt-org/httpaux v0.4.6 h1:EavMWP4BAmk+1VAThMhXW2YdUpfTDbIyydz/mCmZKEI=
 github.com/xmidt-org/httpaux v0.4.6/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
 github.com/xmidt-org/sallust v0.2.10 h1:q5RR3zZ22+FHIGGLNTlARdSqGKYVIQeWL320NybHhxk=
@@ -385,8 +385,8 @@ github.com/xmidt-org/wrp-go/v5 v5.4.7 h1:BJuz1doC6emDJPli9vmXTsroKciU4CsBedu3YJY
 github.com/xmidt-org/wrp-go/v5 v5.4.7/go.mod h1:9yUu4CPck8WP5uzrEVmXMPBtvsTLEzaHWkzG/dtjlmI=
 github.com/xmidt-org/wrphttp v0.4.0 h1:iCDeDHnOjWSuUuJpni4GTCD0DOKEdeN5ddNIfQVd+/4=
 github.com/xmidt-org/wrphttp v0.4.0/go.mod h1:ZUlfeHIPYCLxoqUfURMNaH8XHoH6mfFlT+anLcjUpAQ=
-github.com/xmidt-org/wrpkafka v0.1.33 h1:HzJNpiDylu4gYZHrCVK6LrgpKLFxLashjvjtNZem9QE=
-github.com/xmidt-org/wrpkafka v0.1.33/go.mod h1:tA75wsvIopLPa8h2hcXK8KANK09nX7ldC3bWN9IbZhE=
+github.com/xmidt-org/wrpkafka v0.1.36 h1:DhY7Av1VLEQR1kqVtJ3cXo1QEvNTOojXN5HBsJtTpTM=
+github.com/xmidt-org/wrpkafka v0.1.36/go.mod h1:P4z400XdrJ2YlntAOBkeJ8FSbKGB1r8LUqDQ3lYXT68=
 github.com/yusufpapurcu/wmi v1.2.4 h1:zFUKzehAFReQwLys1b/iSMl+JQGSCSjtVqQn9bBrPo0=
 github.com/yusufpapurcu/wmi v1.2.4/go.mod h1:SBZ9tNy3G9/m5Oi98Zks0QjeHVDvuK0qfxQmPyzfmi0=
 go.opentelemetry.io/auto/sdk v1.2.1 h1:jXsnJ4Lmnqd11kwkBV2LgLoFMZKizbCi5fNZ/ipaZ64=
