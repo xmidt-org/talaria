@@ -373,8 +373,8 @@ github.com/xmidt-org/eventor v1.0.51 h1:9hIbcsQ/dk/z2+ISOUsA7CcTWeYUoS9DAz0Sk/Ft
 github.com/xmidt-org/eventor v1.0.51/go.mod h1:7h3vQdzWfSxq1Icdg5oGAzuYL+efm20UnZIRLyimL+g=
 github.com/xmidt-org/httpaux v0.4.7 h1:NLmppVbjdZJ90MdtmMZcu05xour4UhsziL+UHJMjCeQ=
 github.com/xmidt-org/httpaux v0.4.7/go.mod h1:t+5YuVNn1vWYVVS30MbdprFEkSL+wWCrJWti+7LP+ls=
-github.com/xmidt-org/sallust v0.2.10 h1:q5RR3zZ22+FHIGGLNTlARdSqGKYVIQeWL320NybHhxk=
-github.com/xmidt-org/sallust v0.2.10/go.mod h1:SWs5tDl0oyi1bBgvVU8ucxaR1qjPO66ecyLW8/cAzUk=
+github.com/xmidt-org/sallust v0.2.12 h1:FIu4VHMScKzzcYysw1gou7ap8dh2t7woGoipU2uAAE8=
+github.com/xmidt-org/sallust v0.2.12/go.mod h1:4FOYNgK+6FP3/WXF9N3QZenYLoCD2lNcbc18kjwE91w=
 github.com/xmidt-org/touchstone v0.1.9 h1:4ziNLcZxmxeVtCtiXhFX2gBovzrPMFyrykvpBJn8OUw=
 github.com/xmidt-org/touchstone v0.1.9/go.mod h1:qlgAd8c/5JEX6ZajuysVAK85bvE0v5vZVmyKvqx4Yhw=
 github.com/xmidt-org/webpa-common/v2 v2.10.20 h1:80vdr13S2/2bl5PMTpY8Rvm/CcUom+qPVuNlg5JtrpM=
