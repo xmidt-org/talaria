@@ -1,3 +1,4 @@
+// Deprecated: use github.com/rdkcentral/talaria instead.
 module github.com/xmidt-org/talaria
 
 go 1.27.3
