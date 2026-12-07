@@ -1,8 +1,11 @@
 # talaria
+
+> [!IMPORTANT]
+> **This repository has moved and is archived.** Development continues at
+> [https://github.com/rdkcentral/talaria](https://github.com/rdkcentral/talaria).
+> Please open issues and pull requests there.
 (pronounced "tuh-laa-ree-uh")
 
-[![Build Status](https://github.com/xmidt-org/talaria/actions/workflows/ci.yml/badge.svg)](https://github.com/xmidt-org/talaria/actions/workflows/ci.yml)
-[![codecov.io](https://codecov.io/github/xmidt-org/talaria/coverage.svg?branch=main)](https://codecov.io/github/xmidt-org/talaria?branch=main)
 [![Apache V2 License](http://img.shields.io/badge/license-Apache%20V2-blue.svg)](https://github.com/xmidt-org/talaria/blob/main/LICENSE)
 [![GitHub Release](https://img.shields.io/github/release/xmidt-org/talaria.svg)](https://github.com/xmidt-org/talaria/releases)
 
