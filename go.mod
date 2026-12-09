@@ -23,7 +23,7 @@ require (
 	github.com/thedevsaddam/gojsonq/v2 v2.5.2
 	github.com/twmb/franz-go v1.22.3
 	github.com/xmidt-org/bascule v1.8.4
-	github.com/xmidt-org/candlelight v0.4.2
+	github.com/xmidt-org/candlelight v0.4.4
 	github.com/xmidt-org/clortho v0.1.18
 	github.com/xmidt-org/httpaux v0.4.7
 	github.com/xmidt-org/sallust v0.2.10
